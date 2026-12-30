@@ -55,6 +55,7 @@ A simple list of free services/tools that can be used for development, testing, 
 | [CircleCI](https://circleci.com/)                                          | CI/CD        |
 | [Codemagic](https://codemagic.io/)                                         | Mobile CI/CD |
 | [Bitrise](https://bitrise.io/)                                             | Mobile CI/CD |
+| [Zipline](https://zipline.fast/)                                           | CI runners   |
 
 ---
 
